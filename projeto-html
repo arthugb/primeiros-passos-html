@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página - Módulo I - Primeiros Passos com HTML</title>
+</head>
+<body>
+    <h1 id="inicio">Módulo 1 - Primeiros Passos com HTML</h1>
+    <hr />
+
+    <h2>Índice</h2>
+    <p><b><u>Tópicos que eu entendi</u></b>:</p>
+    <ul>
+        <li><a href="#História">História dos computadores</a></li>
+        <li><a href="#Clients">O que são <i>Clients</i>?</a></li>
+        <li><a href="#Servers">O que são <i>Servers</i>?</a></li>
+        <li><a href="#Html">Como é uma estrutura básica de um HTML?</a></li>
+        <li><a href="#Listas">Entendendo a diferença entre listas ordenadas e não ordenadas</a></li>
+        <li><a href="#links">Links de referências</a></li>
+    </ul>
+
+    <h2 id="História">História dos computadores</h2>
+    <p>A <strong>história dos computadores</strong>  começou com máquinas mecânicas de cálculo, como a <i>Máquina Analítica</i> de <strong><u>Charles Babbage</u></strong> no século <i>XIX</i>. No século <i>XX</i>, surgiram os primeiros computadores eletrônicos, como o <strong><u>ENIAC</u></strong> (1946), enormes e usados principalmente em pesquisas militares.
+      Com o tempo, os computadores foram ficando menores, mais rápidos e acessíveis: dos <i>mainframes</i> (década de 1950), passando pelos <i>microcomputadores</i> (década de 1970), até chegarem aos PCs pessoais e, mais tarde, aos notebooks e smartphones.
+      Hoje, os computadores estão presentes em quase todas as áreas, conectados pela internet, desempenhando papel fundamental na vida moderna.</p>
+    <small><a href="#inicio">(Voltar)</a></small>
+
+    <h2 id="Clients">O que são <i>Clients</i>?</h2>
+    <p><strong><i>Clients</i></strong> (ou <i>clientes</i>) são <i>dispositivos</i> ou <i>programas que consomem serviços de um servidor.</i>
+      Na prática, quando você acessa um site pelo navegador (Google Chrome, Edge, etc.), o navegador é o client e ele faz pedidos (requisições) para um servidor, que responde com as informações (como páginas em HTML, imagens, vídeos etc.).</p>
+    <small><a href="#inicio">(Voltar)</a></small>
+
+    <h2 id="Servers">O que são <i>Servers</i>?</h2>
+    <p><strong>Servers</strong> (ou <i>servidores</i>) são computadores ou programas que <i>fornecem serviços</i> ou <i>informações para os clients</i>.
+      Eles recebem as requisições (pedidos) feitas pelos clientes e respondem com os dados necessários. Por exemplo: quando você entra em um site, o servidor envia os arquivos HTML, CSS, imagens e outros conteúdos para o seu navegador (o client).</p>
+    <small><a href="#inicio">(Voltar)</a></small>
+
+    <h2 id="Html">Como é uma estrutura básica de um HTML?</h2>
+    <p>Todo arquivo <strong>HTML</strong> segue uma estrutura básica, que serve como esqueleto da página.</p>
+    <ol>
+      <li><b>Doctype</b> - <i>indica a versão do HTML usada.</i></li>
+      <li><b>Tag HTML</b> - <i>envolve todo o conteúdo da página.</i></li>
+      <li><b>Head</b> - <i>onde ficam informações do site, como título, descrição e configurações.</i></li>
+      <li><b>Title</b> - <i>mostra o nome da página na aba do navegador.</i></li>
+      <li><b>Body</b> - <i>parte visível do site, onde ficam textos, imagens, links, tabelas e todo o conteúdo que o usuário enxerga.</i></li>
+    </ol>
+    <small><a href="#inicio">(Voltar)</a></small>
+
+    <h2 id="Listas">Entendendo a diferença entre listas ordenadas e não ordenadas</h2>
+    <p><strong>Lista ordenada:</strong> é uma <i>lista em que os itens aparecem em uma sequência numerada</i> (1, 2, 3...) ou <i>em letras</i> (a, b, c...). Ela é usada quando a ordem importa, como em receitas, passo a passo ou ranking. 
+      <strong>Lista não ordenada:</strong> é uma <i>lista em que os itens aparecem com marcadores</i> (bolinhas, quadradinhos, etc.), sem se preocupar com a ordem. Ela é usada para apresentar informações soltas, como uma lista de compras ou tópicos de estudo.</p>
+
+    <small><a href="#inicio">(Voltar)</a></small>
+
+    <h2 id="links">Links de referências</h2>
+    <ul>
+        <li><a href="http://dio.me" target="_blank">http://dio.me</a></li>
+        <li><a href="https://www.w3.org/" target="_blank">https://www.w3.org/</a></li>
+        <li><a href="https://www.w3schools.com/tags/" target="_blank">https://www.w3schools.com/tags/</a></li>
+    </ul>
+
+</body>
+</html>
